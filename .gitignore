@@ -31,3 +31,4 @@ logs/*
 
 # UI / Streamlit служебное
 .env
+reports/inference_results.csv
