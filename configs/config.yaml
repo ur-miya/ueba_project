@@ -1,0 +1,33 @@
+project:
+  name: ueba_poc
+  seed: 42
+
+dataset:
+  name: CERT_r4.2
+  figshare_article_id: 12841247
+  files:
+    dataset: r4.2.tar.bz2
+    answers: answers.tar.bz2
+    readme: SEI_Insider_README.txt
+    checksums_sha256: CHECKSUMS-sha256.txt
+  download_urls:
+    r4.2.tar.bz2: https://ndownloader.figshare.com/files/24856766
+    answers.tar.bz2: https://ndownloader.figshare.com/files/24857828
+    SEI_Insider_README.txt: https://ndownloader.figshare.com/files/24860765
+    CHECKSUMS-sha256.txt: https://ndownloader.figshare.com/files/24857831
+  expected_sha256:
+    r4.2.tar.bz2: null
+
+paths:
+  raw_dir: data/raw
+  interim_dir: data/interim
+  processed_dir: data/processed
+  stream_sim_dir: data/stream_sim
+  models_dir: models
+  reports_dir: reports
+  logs_dir: logs
+
+download:
+  chunk_size_bytes: 1048576
+  timeout_sec: 60
+  max_retries: 5

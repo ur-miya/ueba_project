@@ -1,0 +1,15 @@
+{
+  "threshold": 7.171397367053804,
+  "calib_precision": 0.2,
+  "calib_recall": 0.08441558441558442,
+  "calib_f1": 0.1187214611872146,
+  "calib_percentile": 99.80050251256282,
+  "test_precision": 0.1,
+  "test_recall": 0.045454545454545456,
+  "test_f1": 0.0625,
+  "ensemble_precision": 0.014598540145985401,
+  "ensemble_recall": 0.15151515151515152,
+  "ensemble_f1": 0.02663115845539281,
+  "usb_detector_used": true,
+  "feature_count": 1228
+}

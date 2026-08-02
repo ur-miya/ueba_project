@@ -1,0 +1,33 @@
+# Python артефакты
+__pycache__/
+*.pyc
+
+# Виртуальные окружения
+.venv/
+venv/
+
+# Данные
+data/raw/*
+!data/raw/.gitkeep
+
+data/interim/*
+!data/interim/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+data/stream_sim/*
+!data/stream_sim/.gitkeep
+
+# Модели и scaler'ы
+# models/*.pt
+# models/*.pkl
+# models/*.joblib
+
+# Логи
+logs/*
+!logs/.gitkeep
+*.log
+
+# UI / Streamlit служебное
+.env
