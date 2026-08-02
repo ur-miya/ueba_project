@@ -19,7 +19,9 @@ data/processed/*
 data/stream_sim/*
 !data/stream_sim/.gitkeep
 
-# Модели и scaler'ы
+reports/inference_results.csv
+
+# Модели и scaler
 # models/*.pt
 # models/*.pkl
 # models/*.joblib
@@ -31,4 +33,4 @@ logs/*
 
 # UI / Streamlit служебное
 .env
-reports/inference_results.csv
+
